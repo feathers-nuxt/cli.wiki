@@ -1,0 +1,3 @@
+`npm run fn:deploy` will setup [Nginx](https://www.nginx.com/) as the web server and reverse proxy for your [pod application](https://github.com/feathers-nuxt/cli/wiki/6.-Application-Pods) on a remote host. 
+
+The pod will listen on a private port that can only be accessed with through LAN while Nginx will listen on a public port available over WAN. Nginx will be set up with a free SSL certificate using Let's Encrypt.
